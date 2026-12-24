@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>그리스도의 계절 | 2027 세움교회 차세대 비전트립 특송</title>
+<meta name="description" content="오이타로 떠나는 아이들의 여정을 영상으로 만나 보세요">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="세움교회 차세대">
+<meta property="og:title" content="그리스도의 계절 | 2027 차세대 비전트립 특송">
+<meta property="og:description" content="오이타로 떠나는 아이들의 여정을 영상으로 만나 보세요">
+<meta property="og:url" content="https://stitch-jj.github.io/seum-flowing-/song/">
+<meta property="og:image" content="https://stitch-jj.github.io/seum-flowing-/song/thumb.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:28px 18px;background:#14183A;color:#FFF8EA;font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all}
+main{width:100%;max-width:640px;text-align:center}
+.v{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:0;border-radius:14px;overflow:hidden;background:#000;cursor:pointer}
+.v img,.v iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+h1{margin:26px 0 8px;font-size:25px;line-height:1.4;font-weight:700}
+p{font-size:16px;line-height:1.6;color:#C9CCE6}
+.b{display:block;margin:24px auto 0;max-width:360px;padding:17px 20px;border-radius:14px;background:#FFD660;color:#1B1E44;font-size:18px;font-weight:700;text-decoration:none}
+.h{display:inline-block;margin-top:10px;padding:12px;border:0;background:none;color:#C9CCE6;font:inherit;font-size:16px;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid #FFF8EA;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+  <a class="v" id="v" href="https://youtu.be/bvYcGFokPA8" aria-label="유튜브에서 특송 영상 보기"><img src="thumb.jpg" alt="2027 오이타 비전트립 특송. 밤 강가에 나란히 앉아 별을 보는 아이들과 예수님"></a>
+  <h1>그리스도의 계절</h1>
+  <p>2027 세움교회 차세대 비전트립 특송</p>
+  <a class="b" id="app" href="https://youtu.be/bvYcGFokPA8">유튜브 앱으로 보기</a>
+  <button class="h" id="here" type="button">여기서 바로 보기</button>
+</main>
+<script>
+(function(){
+  var ID='bvYcGFokPA8',U='https://youtu.be/'+ID,ua=navigator.userAgent;
+  var kakao=/KAKAOTALK/i.test(ua),go=U;
+  // 카카오톡 안에서는 바깥(유튜브 앱)으로 넘김
+  if(kakao)go='kakaotalk://web/openExternal?url='+encodeURIComponent(U);
+  else if(/Android/i.test(ua))go='intent://www.youtube.com/watch?v='+ID+'#Intent;scheme=https;package=com.google.android.youtube;S.browser_fallback_url='+encodeURIComponent('https://www.youtube.com/watch?v='+ID)+';end';
+  document.getElementById('app').href=go;document.getElementById('v').href=go;
+  if(kakao)addEventListener('load',function(){setTimeout(function(){location.href=go},300)});
+  document.getElementById('here').addEventListener('click',function(){
+    var d=document.createElement('div');d.className='v';
+    d.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+ID+'?autoplay=1&playsinline=1&rel=0" title="그리스도의 계절 특송 영상" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
+    document.getElementById('v').replaceWith(d);this.remove();
+  });
+})();
+</script>
+</body>
+</html>
